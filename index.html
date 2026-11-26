@@ -105,6 +105,7 @@
   .opt-qty{font-weight:600;color:var(--navy)}
   .opt-val{color:var(--mist)}
   .opt-pp{font-weight:700;color:var(--navy);font-size:18px}
+  .opt-pp small{font-size:13px;font-weight:500;color:var(--mist)}
   .opt-go{width:96px;text-align:center;background:var(--btn);color:var(--navy);font-weight:700;font-size:14px;padding:9px 0;border-radius:999px;transition:background .2s}
   .opt:hover .opt-go{background:var(--btn-hover)}
   .note{text-align:center;font-size:14px;color:var(--mist);margin-top:18px}
@@ -158,8 +159,7 @@
     body{font-size:16px}
     section{padding:58px 0}
     .grid4,.bill,.checks{grid-template-columns:1fr}
-    .options-head{display:none}
-    .opt{grid-template-columns:1fr auto;grid-template-areas:"q go" "v go" "p go";row-gap:0;padding:14px 18px}
+        .opt{grid-template-columns:1fr auto;grid-template-areas:"q go" "v go" "p go";row-gap:0;padding:14px 18px}
     .opt-qty{grid-area:q}.opt-val{grid-area:v;font-size:14px}.opt-pp{grid-area:p;font-size:16px}.opt-go{grid-area:go}
     .quote{font-size:20px}
     .sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:50}
@@ -307,15 +307,14 @@
         <p class="muted">por pessoa, só o Líder Magnético. Na prática, a maioria das empresas treinava uma pessoa só.</p>
       </div>
       <div class="options">
-        <div class="options-head"><span>Pessoas</span><span>Total</span><span>Por pessoa</span><span></span></div>
-        <a class="opt" data-qty="1" href="#"><span class="opt-qty">1 pessoa</span><span class="opt-val">R$ 97</span><span class="opt-pp">R$ 97,00</span><span class="opt-go">Escolher</span></a>
-        <a class="opt" data-qty="2" href="#"><span class="opt-qty">2 pessoas</span><span class="opt-val">R$ 187</span><span class="opt-pp">R$ 93,50</span><span class="opt-go">Escolher</span></a>
-        <a class="opt" data-qty="3" href="#"><span class="opt-qty">3 pessoas</span><span class="opt-val">R$ 267</span><span class="opt-pp">R$ 89,00</span><span class="opt-go">Escolher</span></a>
-        <a class="opt" data-qty="5" href="#"><span class="opt-qty">5 pessoas</span><span class="opt-val">R$ 417</span><span class="opt-pp">R$ 83,40</span><span class="opt-go">Escolher</span></a>
-        <a class="opt" data-qty="8" href="#"><span class="opt-qty">8 pessoas</span><span class="opt-val">R$ 617</span><span class="opt-pp">R$ 77,13</span><span class="opt-go">Escolher</span></a>
-        <a class="opt" data-qty="10" href="#"><span class="opt-qty">10 pessoas</span><span class="opt-val">R$ 717</span><span class="opt-pp">R$ 71,70</span><span class="opt-go">Escolher</span></a>
-        <a class="opt" data-qty="15" href="#"><span class="opt-qty">15 pessoas</span><span class="opt-val">R$ 997</span><span class="opt-pp">R$ 66,47</span><span class="opt-go">Escolher</span></a>
-        <a class="opt" data-qty="20" href="#"><span class="opt-qty">20 pessoas</span><span class="opt-val">R$ 1.237</span><span class="opt-pp">R$ 61,85</span><span class="opt-go">Escolher</span></a>
+                <a class="opt" data-qty="1" href="#"><span class="opt-qty">1 pessoa</span><span class="opt-val">R$ 97 no total</span><span class="opt-pp">R$ 97,00 <small>por pessoa</small></span><span class="opt-go">Escolher</span></a>
+        <a class="opt" data-qty="2" href="#"><span class="opt-qty">2 pessoas</span><span class="opt-val">R$ 187 no total</span><span class="opt-pp">R$ 93,50 <small>por pessoa</small></span><span class="opt-go">Escolher</span></a>
+        <a class="opt" data-qty="3" href="#"><span class="opt-qty">3 pessoas</span><span class="opt-val">R$ 267 no total</span><span class="opt-pp">R$ 89,00 <small>por pessoa</small></span><span class="opt-go">Escolher</span></a>
+        <a class="opt" data-qty="5" href="#"><span class="opt-qty">5 pessoas</span><span class="opt-val">R$ 417 no total</span><span class="opt-pp">R$ 83,40 <small>por pessoa</small></span><span class="opt-go">Escolher</span></a>
+        <a class="opt" data-qty="8" href="#"><span class="opt-qty">8 pessoas</span><span class="opt-val">R$ 617 no total</span><span class="opt-pp">R$ 77,13 <small>por pessoa</small></span><span class="opt-go">Escolher</span></a>
+        <a class="opt" data-qty="10" href="#"><span class="opt-qty">10 pessoas</span><span class="opt-val">R$ 717 no total</span><span class="opt-pp">R$ 71,70 <small>por pessoa</small></span><span class="opt-go">Escolher</span></a>
+        <a class="opt" data-qty="15" href="#"><span class="opt-qty">15 pessoas</span><span class="opt-val">R$ 997 no total</span><span class="opt-pp">R$ 66,47 <small>por pessoa</small></span><span class="opt-go">Escolher</span></a>
+        <a class="opt" data-qty="20" href="#"><span class="opt-qty">20 pessoas</span><span class="opt-val">R$ 1.237 no total</span><span class="opt-pp">R$ 61,85 <small>por pessoa</small></span><span class="opt-go">Escolher</span></a>
       </div>
     </div>
     <p class="note">Todo o pacote em cada inscrição · Acesso vitalício · Garantia de 7 dias</p>
